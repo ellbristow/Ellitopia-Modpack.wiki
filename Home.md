@@ -13,7 +13,7 @@ Feel free to contribute!
 * Astikor Carts
 * Attribute Fix
 * Bamboo Everything
-* [BeeSourceful](beesourceful)
+* [BeeSourceful]
 * Biomes O' Plenty
 * Bountiful
 * Clumps
