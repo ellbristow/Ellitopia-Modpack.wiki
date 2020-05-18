@@ -13,7 +13,7 @@ Feel free to contribute!
 * Astikor Carts
 * Attribute Fix
 * Bamboo Everything
-* [BeeSourceful]
+* [[BeeSourceful]]
 * Biomes O' Plenty
 * Bountiful
 * Clumps
@@ -79,3 +79,6 @@ Feel free to contribute!
 * Valhelsia Structures
 * Water Strainer
 * Waystones
+
+## Not a mod
+[[EllitopiaBears]] (Resource Pack)
