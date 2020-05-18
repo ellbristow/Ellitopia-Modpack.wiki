@@ -1,1 +1,1 @@
-If you've got anything to add/change please contact Chriellex
+If you've got anything to add/change please contact Chriellex or add it [here](https://github.com/ellbristow/Ellitopia-Modpack/issues)
