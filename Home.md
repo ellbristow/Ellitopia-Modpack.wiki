@@ -72,7 +72,7 @@ Feel free to contribute!
 * Spice o Life (Carrot Edition)
 * Storage Drawers
 * The One Probe
-* Thut's Elevators
+* [Thut's Elevators](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Thut's-Elevators)
 * Toolbelt
 * Trinity Weapons
 * Useful Backpacks
