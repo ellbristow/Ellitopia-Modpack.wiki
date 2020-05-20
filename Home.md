@@ -34,7 +34,7 @@ Feel free to contribute!
 * Geolosys
 * Gravestone Mod
 * Happy Trails
-* Immersive Portals
+* [Immersive Portals](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Immersive-Portals#immersive-portals)
 * Inventory Tweaks
 * Just Enough Items
 * JourneyMap
