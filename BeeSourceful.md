@@ -18,7 +18,7 @@ Ender and
 ![](https://github.com/ellbristow/Ellitopia-Modpack/blob/Wiki/Wiki%20pics/BeeSourceful/2.png)
 
 These bees will need flowers to survive just like the vanilla ones. However instead of making honey they will produce different honey combs, that can be used in a Centrifuge to separate out The materials it's made of. But for this process you'll also need a bottle for the occasional honey. All combs has a 20% chance of making honey, but 100% chance of making their own resource eg. iron comb makes 1 iron ingot. 
-
+![](https://github.com/ellbristow/Ellitopia-Modpack/blob/Wiki/Wiki%20pics/BeeSourceful/2020-05-20_21.51.21.png)
 The mod also adds a "Iron Beehive" which basically acts like a normal Beehive. It has room for 3 bees, but only supports the modded bees. They will not be able to enter a vanilla Beehive.
 
 If you want to check out the authors page [click here](https://www.curseforge.com/minecraft/mc-mods/beesourceful)
