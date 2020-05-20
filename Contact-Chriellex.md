@@ -1,0 +1,1 @@
+Hello, You can easily reach me on [Discord](https://discord.gg/6aC4ZZk) (This is the server related to the modpack) Otherwise you can email me on notify.me@chriellex.com or add an [issue](https://github.com/ellbristow/Ellitopia-Modpack/issues)
