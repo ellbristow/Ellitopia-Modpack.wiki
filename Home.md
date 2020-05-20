@@ -20,7 +20,7 @@ Feel free to contribute!
 * Comforts
 * Cosmetic Armor Reworked
 * Craft and Hunt
-* Crafting Station
+* [Crafting Station](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Crafting-Station)
 * Cursed
 * Dangerous Stonecutter
 * Doubledoors
