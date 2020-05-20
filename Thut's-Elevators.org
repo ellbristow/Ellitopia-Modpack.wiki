@@ -1,0 +1,18 @@
+Thut's Elevators adds custom made moving Elevators into minecraft.The 3 main components to Thut's Elevators is 
+Elevator, Elevator control block and Device linker.
+
+[[https://github.com/ellbristow/Ellitopia-Modpack/blob/Wiki/Wiki%20pics/Thut's%20elevators/13.png]]
+** How to
+
+To start off with making your elevator you'll want to make a Device linker and an Elevator control block per stop. Then you'll also need some elevators, you'll need more of these the larger footprint your elevator will have (aka the depending on how many blocks will be transported up and down).
+
+You shift right click with the elevator item in both corners of your elevator. 
+[[https://github.com/ellbristow/Ellitopia-Modpack/blob/Wiki/Wiki%20pics/Thut's%20elevators/Hnet.com-image.gif]]
+
+Then after that place your Elevator controller blocks on each stop of the elevator, they have to be 2 blocks above the elevators landing place.
+[[https://github.com/ellbristow/Ellitopia-Modpack/blob/Wiki/Wiki%20pics/Thut's%20elevators/Hnet.com-image%20(1).gif]]
+
+At last We'll just need to connect everything up. This will be done with the Device Linker. Start off with Shift Right clicking on the elevator. This will link the Device Linker to your elevator. Then after that right click on the controllers until you find an appropriate page. Then shif right click on the floor you want to use. That simple!
+
+
+You can find the authors page [[https://www.curseforge.com/minecraft/mc-mods/thuts-elevators][here]]
