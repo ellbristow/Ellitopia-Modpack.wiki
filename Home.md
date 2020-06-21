@@ -31,7 +31,7 @@ Feel free to contribute!
 * Extra Tags
 * Farming for Blockheads
 * Fast Leaf Decay
-* Geolosys
+* [Geolosys](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Geolosys)
 * Gravestone Mod
 * Happy Trails
 * [Immersive Portals](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Immersive-Portals#immersive-portals)
