@@ -34,6 +34,7 @@ Feel free to contribute!
 * [Geolosys](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Geolosys)
 * Gravestone Mod
 * Happy Trails
+* Industrial Foregoing
 * [Immersive Portals](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Immersive-Portals#immersive-portals)
 * Inventory Tweaks
 * Just Enough Items
