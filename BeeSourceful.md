@@ -12,7 +12,7 @@ Diamond
 Emerald
 Lapiz 
 Ender and 
-(Quartz - We haven't yet found this bee spawning)
+[Quartz](https://github.com/ellbristow/Ellitopia-Modpack/wiki/BeeSourceful/_edit#quartz-bee)
 
 ![](https://github.com/ellbristow/Ellitopia-Modpack/blob/Wiki/Wiki%20pics/BeeSourceful/1.png)
 ![](https://github.com/ellbristow/Ellitopia-Modpack/blob/Wiki/Wiki%20pics/BeeSourceful/2.png)
@@ -22,4 +22,8 @@ These bees will need flowers to survive just like the vanilla ones. However inst
 The mod also adds a "Iron Beehive" which basically acts like a normal Beehive. It has room for 3 bees, but only supports the modded bees. They will not be able to enter a vanilla Beehive.
 
 If you want to check out the authors page [click here](https://www.curseforge.com/minecraft/mc-mods/beesourceful)
+
+### Quartz bee
+
+This bee is spawning in the nether. But for some reason it's spawning in ender nest. This means that when the bee is out of the nest it can't go back in. So you'll need a Bee Hive for it
 
