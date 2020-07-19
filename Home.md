@@ -35,7 +35,8 @@ Feel free to contribute!
 * Gravestone Mod
 * Happy Trails
 * Industrial Foregoing
-* [Immersive Portals](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Immersive-Portals#immersive-portals) -
+* Immersive Enginering
+* [Immersive Portals](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Immersive-Portals#immersive-portals)
 * Inventory Tweaks
 * Just Enough Items -
 * JourneyMap -
