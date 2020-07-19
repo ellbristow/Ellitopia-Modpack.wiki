@@ -39,8 +39,8 @@ Feel free to contribute!
 * [Immersive Portals](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Immersive-Portals#immersive-portals)
 * Inventory Tweaks
 * Just Enough Items -
-* JourneyMap -
-* KleeSlabs -
+* JourneyMap
+* KleeSlabs
 * Large Ore Deposits
 * Light Overlay
 * Mekanism
