@@ -14,7 +14,7 @@ Feel free to contribute!
 * Astikor Carts
 * Attribute Fix
 * Bamboo Everything
-* [[BeeSourceful]](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
+* [BeeSourceful](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
 * Biomes O' Plenty
 * Bountiful
 * Clumps
@@ -86,7 +86,7 @@ Feel free to contribute!
 ### 1.16 -not released
 
 * Bamboo Everything -
-* [[BeeSourceful]](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
+* [BeeSourceful](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
 * Biomes O' Plenty -
 * Comforts -
 * Cosmetic Armor Reworked -
