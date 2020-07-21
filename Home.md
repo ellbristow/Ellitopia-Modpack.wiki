@@ -6,19 +6,20 @@ Feel free to contribute!
 
 ## Mod List
 (Excluding library, API and "core" mods)
+### 1.15.2
 
 * Ambient Sounds
 * Anvil Tweaks
 * Aquaculture
 * Astikor Carts
 * Attribute Fix
-* Bamboo Everything -
-* [[BeeSourceful]]
-* Biomes O' Plenty -
+* Bamboo Everything
+* [[BeeSourceful]](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
+* Biomes O' Plenty
 * Bountiful
 * Clumps
-* Comforts -
-* Cosmetic Armor Reworked -
+* Comforts
+* Cosmetic Armor Reworked
 * Craft and Hunt
 * [Crafting Station](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Crafting-Station)
 * Cursed
@@ -29,38 +30,38 @@ Feel free to contribute!
 * Equipment Tooltips
 * Extra Bows
 * Extra Tags
-* Farming for Blockheads -
-* Fast Leaf Decay -
+* Farming for Blockheads
+* Fast Leaf Decay
 * [Geolosys](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Geolosys)
 * Gravestone Mod
 * Happy Trails
 * Industrial Foregoing
-* Immersive Engineering -
+* Immersive Engineering
 * [Immersive Portals](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Immersive-Portals#immersive-portals)
 * Inventory Tweaks
-* Just Enough Items -
+* Just Enough Items
 * JourneyMap
 * KleeSlabs
 * Large Ore Deposits
 * Light Overlay
 * Mekanism
-* Mekanism Additions -
-* Mekanism Generators -
-* Mekanism Tools -
-* MineColonies -
+* Mekanism Additions
+* Mekanism Generators
+* Mekanism Tools
+* MineColonies 
 * Mining Helment
-* Morpheus -
+* Morpheus
 * Mr Crayfish's Furniture
 * Mr Crayfish's Vehicles
-* Nature's Compass -
-* Nether Portal Fix -
+* Nature's Compass
+* Nether Portal Fix
 * No Recipe Book
 * Overloaded
 * Paintings
 * Pam's Harvescraft Foods
 * Pam's Harvestcraft Trees
-* Refined Storage -
-* Refined Storage Addons -
+* Refined Storage
+* Refined Storage Addons
 * RF Tools
 * RF Tools Builder
 * RF Tools Power
@@ -72,15 +73,40 @@ Feel free to contribute!
 * Silent's Mechanisms
 * Simple Harvest
 * Spice o Life (Carrot Edition)
-* Storage Drawers -
-* The One Probe -
+* Storage Drawers
+* The One Probe
 * [Thut's Elevators](https://github.com/ellbristow/Ellitopia-Modpack/wiki/Thut's-Elevators)
 * Toolbelt
 * Trinity Weapons
 * Useful Backpacks
 * Valhelsia Structures
 * Water Strainer
-* Waystones -
+* Waystones
+
+### 1.16 -not released
+
+* Bamboo Everything -
+* [[BeeSourceful]](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
+* Biomes O' Plenty -
+* Comforts -
+* Cosmetic Armor Reworked -
+* Farming for Blockheads -
+* Fast Leaf Decay -
+* Immersive Engineering -
+* Just Enough Items -
+* Mekanism
+* Mekanism Additions -
+* Mekanism Generators -
+* Mekanism Tools -
+* MineColonies -
+* Morpheus -
+* Nature's Compass -
+* Nether Portal Fix -
+* Refined Storage -
+* Refined Storage Addons -
+* Storage Drawers
+* The One Probe
+* Waystones
 
 ## Not a mod
 [[EllitopiaBears]] (Resource Pack)
