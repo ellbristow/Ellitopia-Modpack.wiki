@@ -98,7 +98,6 @@ Feel free to contribute!
 * Mekanism Additions -
 * Mekanism Generators -
 * Mekanism Tools -
-* MineColonies -
 * Morpheus -
 * Nature's Compass -
 * Nether Portal Fix -
