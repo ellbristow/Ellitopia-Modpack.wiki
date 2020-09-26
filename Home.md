@@ -8,14 +8,14 @@ Feel free to contribute!
 (Excluding library, API and "core" mods)
 ### 1.15.2
 
-* Ambient Sounds
-* Anvil Tweaks
-* Aquaculture
-* Astikor Carts
-* Attribute Fix
-* Bamboo Everything
+* [Ambient Sounds](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
+* [Anvil Tweaks](https://www.curseforge.com/minecraft/mc-mods/anvil-tweaks)
+* [Aquaculture](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+* [Astikor Carts](https://www.curseforge.com/minecraft/mc-mods/astikorcarts)
+* [Attribute Fix](https://www.curseforge.com/minecraft/mc-mods/attributefix)
+* [Bamboo Everything](https://www.curseforge.com/minecraft/mc-mods/bamboo-everything-forge)
 * [BeeSourceful](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
-* Biomes O' Plenty
+* [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)
 * Bountiful
 * Clumps
 * Comforts
@@ -85,9 +85,13 @@ Feel free to contribute!
 
 ### 1.16 -not released
 
-* Bamboo Everything -
+* [Ambient Sounds](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
+* [Anvil Tweaks](https://www.curseforge.com/minecraft/mc-mods/anvil-tweaks)
+* [Aquaculture](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+* [Attribute Fix](https://www.curseforge.com/minecraft/mc-mods/attributefix)
+* [Bamboo Everything](https://www.curseforge.com/minecraft/mc-mods/bamboo-everything-forge)
 * [BeeSourceful](https://github.com/ellbristow/Ellitopia-Modpack/wiki/beesourceful)
-* Biomes O' Plenty -
+* [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)
 * Comforts -
 * Cosmetic Armor Reworked -
 * Farming for Blockheads -
